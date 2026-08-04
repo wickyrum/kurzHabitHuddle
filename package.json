@@ -2,8 +2,11 @@
   "name": "habbit-huddle-bot",
   "version": "1.0.0",
   "description": "",
+  "type": "module",
   "main": "index.js",
   "scripts": {
+    "start": "node .",
+    "lint": "eslint .",
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "nodemon index.js"
   },
@@ -12,5 +15,10 @@
   "license": "ISC",
   "dependencies": {
     "discord.js": "^14.26.4"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.6.0",
+    "typescript": "^5.9.3"
   }
 }
